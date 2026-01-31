@@ -1,0 +1,23 @@
+artifact_path: /Users/cristiano/Desktop/DESAFIOS-DIO-2026/desafio-machine_learning/mlruns/1/models/m-b2e2a89ed812469383f847cc46430d01/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-b2e2a89ed812469383f847cc46430d01
+model_size_bytes: 414
+model_uuid: m-b2e2a89ed812469383f847cc46430d01
+prompts: null
+run_id: a6c8e7e1a48c4e60ac8b46ec3c78b974
+utc_time_created: '2026-01-31 13:19:18.395759'
